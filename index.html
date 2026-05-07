@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Materio Dashboard Clone</title>
+    <!-- Bootstrap 5 CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Boxicons for UI elements -->
+    <link href="https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="d-flex">
+        <!-- Sidebar -->
+        <nav class="sidebar bg-white border-end d-none d-lg-block">
+            <div class="p-3 mb-2 d-flex align-items-center">
+                <i class='bx bxs-vial text-primary fs-3 me-2'></i>
+                <span class="fw-bold fs-5 text-uppercase">Materio</span>
+            </div>
+            
+            <div class="sidebar-menu">
+                <small class="text-muted px-3 text-uppercase fw-bold" style="font-size: 10px;">Dashboards</small>
+                <a href="#" class="nav-link active"><i class='bx bx-home-circle'></i> CRM</a>
+                <a href="#" class="nav-link"><i class='bx bx-analyse'></i> Analytics</a>
+                <a href="#" class="nav-link"><i class='bx bx-cart'></i> eCommerce</a>
+                
+                <small class="text-muted px-3 text-uppercase fw-bold mt-4 d-block" style="font-size: 10px;">Apps & Pages</small>
+                <a href="#" class="nav-link"><i class='bx bx-envelope'></i> Email</a>
+                <a href="#" class="nav-link"><i class='bx bx-chat'></i> Chat</a>
+                <a href="#" class="nav-link"><i class='bx bx-calendar'></i> Calendar</a>
+                <a href="#" class="nav-link"><i class='bx bx-user'></i> Users</a>
+            </div>
+        </nav>
+
+        <!-- Main Content -->
+        <main class="flex-grow-1 bg-light">
+            <!-- Navbar -->
+            <header class="navbar navbar-expand bg-white px-4 py-2 mb-4 sticky-top border-bottom">
+                <div class="container-fluid p-0">
+                    <div class="d-flex align-items-center w-50">
+                        <i class='bx bx-search fs-5 text-muted me-2'></i>
+                        <input type="text" class="form-control border-0 shadow-none" placeholder="Search (Ctrl+/)">
+                    </div>
+                    <div class="ms-auto d-flex align-items-center gap-3">
+                        <i class='bx bx-globe fs-5'></i>
+                        <i class='bx bx-moon fs-5'></i>
+                        <i class='bx bx-grid-alt fs-5'></i>
+                        <div class="position-relative">
+                            <i class='bx bx-bell fs-5'></i>
+                            <span class="position-absolute top-0 start-100 translate-middle badge rounded-pill bg-danger" style="font-size: 8px;">5</span>
+                        </div>
+                        <img src="https://i.pravatar.cc/32" class="rounded-circle" alt="User">
+                    </div>
+                </div>
+            </header>
+
+            <div class="container-fluid px-4">
+                <!-- Top Row Statistics -->
+                <div class="row g-4 mb-4">
+                    <div class="col-md-3">
+                        <div class="card h-100 border-0 shadow-sm p-3 position-relative">
+                            <div>
+                                <h6 class="text-muted mb-1">Ratings</h6>
+                                <h4 class="mb-1">13k <span class="text-success fs-6">+15.6%</span></h4>
+                                <span class="badge bg-soft-primary text-primary">Year of 2021</span>
+                            </div>
+                            <img src="https://cdn-icons-png.flaticon.com/512/3048/3048122.png" class="stat-img" width="60">
+                        </div>
+                    </div>
+                    <div class="col-md-3">
+                        <div class="card h-100 border-0 shadow-sm p-3 position-relative">
+                            <div>
+                                <h6 class="text-muted mb-1">Sessions</h6>
+                                <h4 class="mb-1">24.5k <span class="text-danger fs-6">-20%</span></h4>
+                                <span class="badge bg-light text-muted">Last Week</span>
+                            </div>
+                            <img src="https://cdn-icons-png.flaticon.com/512/3048/3048127.png" class="stat-img" width="60">
+                        </div>
+                    </div>
+                    <div class="col-md-6">
+                        <div class="card border-0 shadow-sm h-100 p-3">
+                            <div class="d-flex justify-content-between">
+                                <h6>Transactions</h6>
+                                <i class='bx bx-dots-vertical-rounded'></i>
+                            </div>
+                            <div class="row mt-3 text-center">
+                                <div class="col-4 border-end">
+                                    <div class="bg-soft-primary p-2 rounded d-inline-block mb-2"><i class='bx bx-trending-up text-primary fs-4'></i></div>
+                                    <p class="mb-0 text-muted small">Sales</p>
+                                    <h5 class="mb-0">245k</h5>
+                                </div>
+                                <div class="col-4 border-end">
+                                    <div class="bg-soft-success p-2 rounded d-inline-block mb-2"><i class='bx bx-user text-success fs-4'></i></div>
+                                    <p class="mb-0 text-muted small">Customers</p>
+                                    <h5 class="mb-0">12.5k</h5>
+                                </div>
+                                <div class="col-4">
+                                    <div class="bg-soft-warning p-2 rounded d-inline-block mb-2"><i class='bx bx-package text-warning fs-4'></i></div>
+                                    <p class="mb-0 text-muted small">Products</p>
+                                    <h5 class="mb-0">1.54k</h5>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Middle Row: Sales & Reports -->
+                <div class="row g-4 mb-4">
+                    <div class="col-md-4">
+                        <div class="card border-0 shadow-sm p-4 h-100">
+                            <h6>Total Sales</h6>
+                            <h4 class="mb-4">$21,845</h4>
+                            <!-- Placeholder for Chart Area -->
+                            <div class="chart-placeholder bg-light rounded" style="height: 150px; border: 2px dashed #ddd;"></div>
+                        </div>
+                    </div>
+                    <div class="col-md-4">
+                        <div class="card border-0 shadow-sm p-4 h-100">
+                            <h6>Revenue Report</h6>
+                            <div class="d-flex gap-3 mb-3">
+                                <small><span class="dot bg-success"></span> Earning</small>
+                                <small><span class="dot bg-secondary"></span> Expense</small>
+                            </div>
+                            <div class="d-flex align-items-end gap-2 h-100">
+                                <div class="bar bg-success" style="height: 60%;"></div>
+                                <div class="bar bg-secondary" style="height: 40%;"></div>
+                                <div class="bar bg-success" style="height: 80%;"></div>
+                                <div class="bar bg-secondary" style="height: 30%;"></div>
+                                <div class="bar bg-success" style="height: 90%;"></div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-4">
+                        <div class="card border-0 shadow-sm p-4 h-100 text-center">
+                            <h6>Sales Overview</h6>
+                            <div class="donut-chart mx-auto my-3">
+                                <div class="donut-inner">
+                                    <h4 class="mb-0">102k</h4>
+                                    <small class="text-muted">Weekly Visits</small>
+                                </div>
+                            </div>
+                            <div class="row mt-3 text-start small">
+                                <div class="col-6 mb-2">● Apparel: $12,150</div>
+                                <div class="col-6 mb-2">● Electronic: $24,900</div>
+                                <div class="col-6">● FMCG: $12,750</div>
+                                <div class="col-6">● Other: $50,200</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Bottom Row: Payment & Timeline -->
+                <div class="row g-4">
+                    <div class="col-md-4">
+                        <div class="card border-0 shadow-sm p-4 h-100">
+                            <div class="d-flex justify-content-between mb-3">
+                                <h6>Upgrade Your Plan</h6>
+                                <i class='bx bx-dots-vertical-rounded'></i>
+                            </div>
+                            <div class="bg-soft-primary p-3 rounded d-flex justify-content-between align-items-center mb-4">
+                                <div>
+                                    <p class="mb-0 fw-bold">Platinum</p>
+                                    <small class="text-muted">Upgrade Plan</small>
+                                </div>
+                                <h4 class="mb-0 text-primary">$2,124<small class="fs-6 text-muted">/Year</small></h4>
+                            </div>
+                            <div class="mb-3">
+                                <label class="small text-muted mb-2">Payment Details</label>
+                                <div class="d-flex align-items-center border rounded p-2 mb-2">
+                                    <i class='bx bxl-visa fs-3 text-primary me-2'></i>
+                                    <div class="flex-grow-1"><small>Credit Card</small><br><b>5688 xxxx xxxx 2356</b></div>
+                                    <div class="badge bg-light text-dark">CVV</div>
+                                </div>
+                                <div class="d-flex align-items-center border rounded p-2">
+                                    <i class='bx bxl-mastercard fs-3 text-warning me-2'></i>
+                                    <div class="flex-grow-1"><small>Credit Card</small><br><b>8562 xxxx xxxx 4563</b></div>
+                                    <div class="badge bg-light text-dark">CVV</div>
+                                </div>
+                            </div>
+                            <button class="btn btn-primary w-100">PROCESS TO PAYMENT</button>
+                        </div>
+                    </div>
+                    
+                    <div class="col-md-4">
+                        <div class="card border-0 shadow-sm p-4 h-100">
+                            <h6>Meeting Schedule</h6>
+                            <div class="mt-3">
+                                <div class="d-flex align-items-center mb-3">
+                                    <img src="https://i.pravatar.cc/40?img=1" class="rounded-circle me-3">
+                                    <div class="flex-grow-1"><small class="fw-bold">Call with Woods</small><br><small class="text-muted">21 Jul | 08:20-10:30</small></div>
+                                    <span class="badge bg-soft-info text-info">Business</span>
+                                </div>
+                                <div class="d-flex align-items-center mb-3">
+                                    <img src="https://i.pravatar.cc/40?img=2" class="rounded-circle me-3">
+                                    <div class="flex-grow-1"><small class="fw-bold">Call with Hilda</small><br><small class="text-muted">21 Jul | 11:00-12:00</small></div>
+                                    <span class="badge bg-soft-success text-success">Meditation</span>
+                                </div>
+                                <div class="d-flex align-items-center mb-3">
+                                    <img src="https://i.pravatar.cc/40?img=3" class="rounded-circle me-3">
+                                    <div class="flex-grow-1"><small class="fw-bold">Conference call</small><br><small class="text-muted">21 Jul | 02:00-03:30</small></div>
+                                    <span class="badge bg-soft-warning text-warning">Dinner</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-md-4">
+                        <div class="card border-0 shadow-sm overflow-hidden h-100">
+                            <img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?auto=format&fit=crop&w=400&q=80" class="card-img-top" style="height: 150px; object-fit: cover;">
+                            <div class="card-body">
+                                <span class="badge bg-light text-muted mb-2">Jan 24</span>
+                                <h6>Developer Meetup</h6>
+                                <p class="small text-muted">The WordPress open source project is the community behind the...</p>
+                                <hr>
+                                <div class="d-flex justify-content-between text-muted small">
+                                    <span><i class='bx bx-star'></i> Interested</span>
+                                    <span><i class='bx bx-check-circle'></i> Joined</span>
+                                    <span><i class='bx bx-user-plus'></i> Invited</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <footer class="p-4 text-muted small d-flex justify-content-between">
+                <span>© 2026, made with ❤️ by ThemeSelection</span>
+                <div>
+                    <a href="#" class="text-decoration-none me-3">License</a>
+                    <a href="#" class="text-decoration-none">Support</a>
+                </div>
+            </footer>
+        </main>
+    </div>
+
+</body>
+</html>

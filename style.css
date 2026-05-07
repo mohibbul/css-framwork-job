@@ -1,0 +1,114 @@
+:root {
+    --sidebar-width: 260px;
+    --primary-color: #9055FD;
+    --soft-primary: #f0eaff;
+}
+
+body {
+    font-family: 'Public Sans', sans-serif;
+    background-color: #F4F5FA;
+}
+
+/* Sidebar Styling */
+.sidebar {
+    width: var(--sidebar-width);
+    height: 100vh;
+    position: sticky;
+    top: 0;
+}
+
+.sidebar-menu .nav-link {
+    padding: 10px 20px;
+    color: #5d596c;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    font-size: 14px;
+    border-radius: 0 50px 50px 0;
+    margin-right: 15px;
+    margin-bottom: 4px;
+}
+
+.sidebar-menu .nav-link i {
+    font-size: 18px;
+}
+
+.sidebar-menu .nav-link:hover, .sidebar-menu .nav-link.active {
+    background-color: var(--soft-primary);
+    color: var(--primary-color);
+}
+
+.sidebar-menu .nav-link.active {
+    background: linear-gradient(72.47deg, var(--primary-color) 22.16%, rgba(144, 85, 253, 0.7) 76.47%);
+    color: white;
+}
+
+/* Custom UI Components */
+.bg-soft-primary { background-color: #f0eaff; }
+.bg-soft-success { background-color: #e8fadf; }
+.bg-soft-warning { background-color: #fff3e0; }
+.bg-soft-info { background-color: #e0f7fa; }
+
+.text-primary { color: var(--primary-color) !important; }
+.btn-primary { background-color: var(--primary-color); border: none; }
+.btn-primary:hover { background-color: #7e46e0; }
+
+.stat-img {
+    position: absolute;
+    right: 10px;
+    bottom: 10px;
+    opacity: 0.8;
+}
+
+.dot {
+    height: 8px;
+    width: 8px;
+    border-radius: 50%;
+    display: inline-block;
+    margin-right: 5px;
+}
+
+/* Bar Chart Mockup */
+.bar {
+    width: 15px;
+    border-radius: 4px 4px 0 0;
+    margin-right: 5px;
+}
+
+/* Donut Chart Mockup */
+.donut-chart {
+    width: 120px;
+    height: 120px;
+    border-radius: 50%;
+    background: conic-gradient(var(--primary-color) 70%, #eee 0);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+}
+
+.donut-inner {
+    width: 90px;
+    height: 90px;
+    background: white;
+    border-radius: 50%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+/* Card Styling */
+.card {
+    border-radius: 10px;
+    transition: transform 0.2s;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+}
+
+input::placeholder {
+    font-size: 14px;
+    color: #b0b0b0;
+}
